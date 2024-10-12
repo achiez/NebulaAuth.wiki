@@ -1,5 +1,7 @@
-# Problems with importing maFile from SDA 
+# How to import old mafiles
+
 This page explains how you can import mafiles from [`SDA`](https://github.com/Jessecar96/SteamDesktopAuthenticator) and problems you may face
+
 In NebulaAuth there 4 different ways to import your mafiles:
 1. Press `Import` in `File` menu on the app bar
 2. Copy selected mafiles in explorer's folder with CTRL+C and press CTRL+V in NebulaAuth
