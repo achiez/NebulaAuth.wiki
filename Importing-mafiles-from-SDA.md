@@ -16,7 +16,7 @@ If you see some unstructured data like that:
 
 You should decrypt your mafiles
 
-### Decryption: 
+### Decryption 
 - Open the old SDA application
 - Enter your encryption password
 - Click "Setup Encryption" <br/>
